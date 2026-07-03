@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "3920499969",
+    "project_id": "foodaholic-india-c7526",
+    "storage_bucket": "foodaholic-india-c7526.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3920499969:android:cdac89c25f8a3a698f3700",
+        "android_client_info": {
+          "package_name": "com.example.foodaholicindia"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "3920499969-78crq7n4hern2akuqupg6kv8nekip0nt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBR7IO2tg6YlLVsAbNQzumWQtep188XUwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "3920499969-78crq7n4hern2akuqupg6kv8nekip0nt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

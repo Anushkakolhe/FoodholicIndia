@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/list"
+        android:title="HOME"
+        android:icon="@drawable/baseline_format_list_bulleted_24">
+    </item>
+    <item
+        android:id="@+id/shopping"
+        android:title="Shopping"
+        android:icon="@drawable/baseline_shopping_basket_24">
+
+    </item>
+    <item
+        android:id="@+id/fav"
+        android:title="Location"
+        android:icon="@drawable/baseline_location_on_24">
+    </item>
+
+    <item
+        android:id="@+id/account"
+        android:title="Account"
+        android:icon="@drawable/baseline_person_24">
+    </item>
+</menu>
